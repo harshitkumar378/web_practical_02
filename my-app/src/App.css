@@ -1,0 +1,64 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #fef3c7, #fde68a, #fca5a5);
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 34px;
+  color: #1f2937;
+}
+
+h2 {
+  margin: 24px 0 12px;
+  font-size: 28px;
+  color: #111827;
+}
+
+.text {
+  margin: 10px 0;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.message {
+  margin: 0 0 24px;
+  font-size: 18px;
+  color: #b45309;
+  font-weight: 600;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #f97316;
+  color: #ffffff;
+}
+
+button:hover {
+  background: #ea580c;
+}
